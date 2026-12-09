@@ -11,7 +11,7 @@ Kaia Berger                    : Your Name
 Kaia Berger                    : Your Name
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-"I am a civil engineering student at Cornell University. In the future, I want to design homes and buildings." 
+"I am a civil engineering student at Cornell University. In the future, I want to design homes and buildings." : "text"
 
 # Theme and Style
 theme: jekyll-theme-minimal
