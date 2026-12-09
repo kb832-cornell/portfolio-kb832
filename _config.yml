@@ -7,15 +7,15 @@
 
 
 # Site Settings
-title                    : Your Name
-name                     : Your Name
+Kaia Berger                    : Your Name
+Kaia Berger                    : Your Name
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
-description              : "Mechanical engineering student at Cornell. [What you like working on.]"
+"I am a civil engineering student at Cornell University. In the future, I want to design homes and buildings." 
 
 # Theme and Style
 theme: jekyll-theme-minimal
-color_scheme: light # light/default, dark, aqua, or desert
+color_scheme: light
 
 sass:
   style: compressed
