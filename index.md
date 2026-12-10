@@ -5,4 +5,4 @@ title: Home
 
 ## About me
 
-"Civil engineering student at Cornell. I hope to one day design homes and am currently seeking an internship in construction"
+I am a sophomore at Cornell University studying civil engineering. I am interested in home design and construction and I am seeking a construction management internship
